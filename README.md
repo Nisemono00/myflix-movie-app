@@ -419,7 +419,7 @@ Movie data provided by [The Movie Database (TMDB)](https://www.themoviedb.org/).
 - **Movie Data**: [TMDB API](https://www.themoviedb.org/)
 - **Design Inspiration**: Netflix
 - **Icons**: SVG icons from various sources
-- **Developer**: [Someone]
+- **Developer**: Someone
 
 ---
 
